@@ -1,4 +1,5 @@
 # Awesome [Programming](https://en.wikipedia.org/wiki/Programming_language) [Language](https://en.wikipedia.org/wiki/List_of_programming_languages) Design [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/ProgrammingLanguages/)
 
 <p align="center">
